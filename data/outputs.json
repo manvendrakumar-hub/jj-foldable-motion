@@ -1,0 +1,52 @@
+[
+  {
+    "id": "m1-float-and-fold",
+    "n": 1,
+    "label": "Motion 1 \u00b7 Float and fold",
+    "dur": "6.5 s",
+    "cap": "The reference fold, replicated, on the real hinges. The open frame floats, the temples fold down and swing in, both halves swing back on the bridge plate's screws, it holds, and opens again.",
+    "ratio": "1 / 1",
+    "w": 1080,
+    "h": 1080,
+    "fps": 30,
+    "frames": 196,
+    "status": "ready",
+    "video": "videos/m1-float-and-fold.mp4",
+    "poster": "videos/m1-float-and-fold-poster.jpg",
+    "bytes": 438089,
+    "download": {
+      "src": "videos/m1-float-and-fold-download.mp4",
+      "name": "JJ253861-Motion1-FloatAndFold.mp4",
+      "bytes": 3001202
+    },
+    "thumb": {
+      "src": "videos/m1-float-and-fold-thumbnail.jpg",
+      "name": "JJ253861-Motion1-thumbnail.jpg"
+    }
+  },
+  {
+    "id": "m2-orbit-fold",
+    "n": 2,
+    "label": "Motion 2 \u00b7 Orbit fold",
+    "dur": "8.0 s",
+    "cap": "One continuous camera orbit around the frame while it folds: front hero, round the side and behind, high for the bridge flip, then a push-in on the folded stack.",
+    "ratio": "1 / 1",
+    "w": 1080,
+    "h": 1080,
+    "fps": 30,
+    "frames": 240,
+    "status": "ready",
+    "video": "videos/m2-orbit-fold.mp4",
+    "poster": "videos/m2-orbit-fold-poster.jpg",
+    "bytes": 577862,
+    "download": {
+      "src": "videos/m2-orbit-fold-download.mp4",
+      "name": "JJ253861-Motion2-OrbitFold.mp4",
+      "bytes": 3526733
+    },
+    "thumb": {
+      "src": "videos/m2-orbit-fold-thumbnail.jpg",
+      "name": "JJ253861-Motion2-thumbnail.jpg"
+    }
+  }
+]

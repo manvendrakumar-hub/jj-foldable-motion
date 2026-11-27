@@ -1,0 +1,77 @@
+[
+  {
+    "id": "pid-253861",
+    "n": 1,
+    "label": "PID 253861 · JJ S70522",
+    "dur": "7.5 s",
+    "cap": "48□22-145 (139 mm) · Piano-Black Acetate, Light Gunmetal hardware, Gradient Blue Nylon (UUG-41) lens, Silk Float & Fold v4.",
+    "ratio": "1 / 1",
+    "w": 1080,
+    "h": 1080,
+    "fps": 30,
+    "frames": 224,
+    "status": "ready",
+    "video": "videos/pid-253861.mp4",
+    "poster": "videos/pid-253861-poster.jpg",
+    "bytes": 0,
+    "download": {
+      "src": "videos/pid-253861-download.mp4",
+      "name": "JJ253861_Fold1_SilkV4.mp4",
+      "bytes": 4747442
+    },
+    "thumb": {
+      "src": "videos/pid-253861-thumbnail.jpg",
+      "name": "JJ253861-thumbnail.jpg"
+    }
+  },
+  {
+    "id": "pid-253862",
+    "n": 2,
+    "label": "PID 253862 · JJ S70523",
+    "dur": "7.5 s",
+    "cap": "51□22-145 (142 mm) · Reddish-Pinkish Rosewood Havana Acetate, Light Gunmetal hardware, Champagne-Green Nylon (BRNG0192) lens.",
+    "ratio": "1 / 1",
+    "w": 1080,
+    "h": 1080,
+    "fps": 30,
+    "frames": 224,
+    "status": "ready",
+    "video": "videos/pid-253862.mp4",
+    "poster": "videos/pid-253862-poster.jpg",
+    "bytes": 0,
+    "download": {
+      "src": "videos/pid-253862-download.mp4",
+      "name": "JJ253862_Fold1_SilkV4.mp4",
+      "bytes": 4226742
+    },
+    "thumb": {
+      "src": "videos/pid-253862-thumbnail.jpg",
+      "name": "JJ253862-thumbnail.jpg"
+    }
+  },
+  {
+    "id": "pid-253863",
+    "n": 3,
+    "label": "PID 253863 · JJ S70524",
+    "dur": "7.5 s",
+    "cap": "50□21-145 (139 mm) · Semi-Translucent Burgundy Cat-Eye Acetate, Light Gunmetal hardware, Gradient Rose Nylon (PG-68) lens.",
+    "ratio": "1 / 1",
+    "w": 1080,
+    "h": 1080,
+    "fps": 30,
+    "frames": 224,
+    "status": "ready",
+    "video": "videos/pid-253863.mp4",
+    "poster": "videos/pid-253863-poster.jpg",
+    "bytes": 0,
+    "download": {
+      "src": "videos/pid-253863-download.mp4",
+      "name": "JJ253863_Fold1_SilkV4.mp4",
+      "bytes": 4239814
+    },
+    "thumb": {
+      "src": "videos/pid-253863-thumbnail.jpg",
+      "name": "JJ253863-thumbnail.jpg"
+    }
+  }
+]

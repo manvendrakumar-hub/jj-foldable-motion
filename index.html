@@ -387,6 +387,7 @@
     <div class="tabs" role="tablist" aria-label="Showcase sections">
       <button type="button" role="tab" id="tab-plan" class="tab" aria-selected="true" aria-controls="panel-plan" data-tab="plan">Plan</button>
       <button type="button" role="tab" id="tab-outputs" class="tab" aria-selected="false" aria-controls="panel-outputs" tabindex="-1" data-tab="outputs">Outputs</button>
+      <button type="button" role="tab" id="tab-pids" class="tab" aria-selected="false" aria-controls="panel-pids" tabindex="-1" data-tab="pids">All 3 PIDs</button>
     </div>
   </div>
 
@@ -509,6 +510,17 @@
   <p class="foot" style="margin-top:56px;">Web preview copies: H.264, 720 px square, no audio. The download is the full 1080 px render. Every frame is rendered from the product's 3D file.</p>
 </div>
 
+<!-- ============================ ALL 3 PIDS ============================ -->
+<div class="panel" id="panel-pids" role="tabpanel" aria-labelledby="tab-pids" hidden>
+  <header>
+    <p class="eyebrow"><i></i>John Jacobs · Foldable Range</p>
+    <h1>All 3 PIDs</h1>
+    <p class="lede">All three John Jacobs Foldable PIDs (<code>253861</code>, <code>253862</code>, <code>253863</code>) rendered in the Silk Float &amp; Fold v4 motion. Click any preview to enlarge, or download the full 1080 px video directly.</p>
+  </header>
+  <div id="pid-cards" class="grid g3" style="margin-top:36px;"><div class="loadnote">Loading the 3 PIDs…</div></div>
+  <p class="foot" style="margin-top:56px;">Web preview copies: H.264, 720 px square, no audio. Each download button delivers the full 1080 px render (&lt; 5 MB).</p>
+</div>
+
 <p class="foot">John Jacobs · Foldable motion · internal showcase · working notes, subject to change.</p>
 </div>
 
@@ -610,7 +622,7 @@
   }
 
   /* ---------------- tabs ---------------- */
-  var TABS = ["plan", "outputs"];
+  var TABS = ["plan", "outputs", "pids"];
   var tabEls = {}, panelEls = {};
   TABS.forEach(function (t) { tabEls[t] = document.getElementById("tab-" + t); panelEls[t] = document.getElementById("panel-" + t); });
   var current = null;
@@ -649,6 +661,15 @@
   }).catch(function () {
     var h = document.getElementById("cards"); h.textContent = "";
     h.appendChild(el("div", "loadnote", "The motions could not be loaded. Open the page through a web address, not as a file."));
+  });
+
+  /* ---------------- all 3 PIDs ---------------- */
+  getJSON("data/pids.json").then(function (rows) {
+    var host = document.getElementById("pid-cards"); host.textContent = "";
+    rows.forEach(function (c) { host.appendChild(mkCard(c)); });
+  }).catch(function () {
+    var h = document.getElementById("pid-cards"); h.textContent = "";
+    h.appendChild(el("div", "loadnote", "The 3 PIDs could not be loaded. Open the page through a web address, not as a file."));
   });
 
   select(fromHash(), false);

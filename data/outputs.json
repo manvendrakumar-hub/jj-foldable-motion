@@ -83,6 +83,13 @@
         "name": "JJ253861-Motion2-Orbit360-1080.lottie",
         "bytes": 2866088,
         "tip": ".lottie file for app players (Flutter, iOS, Android, web). Same animation as the JSON, zipped."
+      },
+      {
+        "label": "Lottie ≤1 MB",
+        "src": "videos/m2-orbit-fold-lottie-340-20fps.json",
+        "name": "JJ253861-Motion2-Orbit360-340px-20fps.json",
+        "bytes": 969583,
+        "tip": "340 px, 20 fps, 970 KB. Identical on screens up to 340 px, softer above that. Same frames, same timing as the 1080 file."
       }
     ]
   }

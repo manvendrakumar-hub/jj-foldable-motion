@@ -76,6 +76,13 @@
         "name": "JJ253861-Motion2-Orbit360-1080-20fps.json",
         "bytes": 4146088,
         "tip": "Image sequence (not vector), 1080 px, 20 fps, on white."
+      },
+      {
+        "label": "DotLottie",
+        "src": "videos/m2-orbit-fold-1080.lottie",
+        "name": "JJ253861-Motion2-Orbit360-1080.lottie",
+        "bytes": 2866088,
+        "tip": ".lottie file for app players (Flutter, iOS, Android, web). Same animation as the JSON, zipped."
       }
     ]
   }

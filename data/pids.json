@@ -38,11 +38,11 @@
     "status": "ready",
     "video": "videos/pid-253862.mp4",
     "poster": "videos/pid-253862-poster.jpg",
-    "bytes": 592176,
+    "bytes": 608444,
     "download": {
       "src": "videos/pid-253862-download.mp4",
       "name": "JJ253862_Fold1_SilkV4.mp4",
-      "bytes": 4309200
+      "bytes": 4147649
     },
     "thumb": {
       "src": "videos/pid-253862-thumbnail.jpg",

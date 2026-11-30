@@ -28,25 +28,55 @@
     "id": "m2-orbit-fold",
     "n": 2,
     "label": "Motion 2 \u00b7 Orbit fold",
-    "dur": "8.0 s",
-    "cap": "One continuous camera orbit around the frame while it folds: front hero, round the side and behind, high for the bridge flip, then a push-in on the folded stack.",
+    "dur": "10.3 s",
+    "cap": "One continuous camera orbit around the frame while it folds: front hero, round the side and behind, high for the bridge flip. Once it is fully folded, the camera makes a full 360\u00b0 turn around the folded frame and settles on a front three-quarter.",
     "ratio": "1 / 1",
     "w": 1080,
     "h": 1080,
     "fps": 30,
-    "frames": 240,
+    "frames": 310,
     "status": "ready",
     "video": "videos/m2-orbit-fold.mp4",
     "poster": "videos/m2-orbit-fold-poster.jpg",
-    "bytes": 577862,
+    "bytes": 1137052,
     "download": {
       "src": "videos/m2-orbit-fold-download.mp4",
-      "name": "JJ253861-Motion2-OrbitFold.mp4",
-      "bytes": 3526733
+      "name": "JJ253861-Motion2-Orbit360-1080.mp4",
+      "bytes": 4638300
     },
     "thumb": {
       "src": "videos/m2-orbit-fold-thumbnail.jpg",
       "name": "JJ253861-Motion2-thumbnail.jpg"
-    }
+    },
+    "formats": [
+      {
+        "label": "AVIF",
+        "src": "videos/m2-orbit-fold-1080.avif",
+        "name": "JJ253861-Motion2-Orbit360-1080.avif",
+        "bytes": 2407808,
+        "tip": "Animated, 1080 px. Best quality for its size. Works in an img tag."
+      },
+      {
+        "label": "WebP",
+        "src": "videos/m2-orbit-fold-1080.webp",
+        "name": "JJ253861-Motion2-Orbit360-1080.webp",
+        "bytes": 4449076,
+        "tip": "Animated, 1080 px. Works in an img tag on every modern browser."
+      },
+      {
+        "label": "GIF",
+        "src": "videos/m2-orbit-fold-440-15fps.gif",
+        "name": "JJ253861-Motion2-Orbit360-440px-15fps.gif",
+        "bytes": 4973498,
+        "tip": "440 px, 15 fps. Last resort: GIF is too heavy at 1080 px."
+      },
+      {
+        "label": "Lottie JSON",
+        "src": "videos/m2-orbit-fold-lottie-1080-20fps.json",
+        "name": "JJ253861-Motion2-Orbit360-1080-20fps.json",
+        "bytes": 4146088,
+        "tip": "Image sequence (not vector), 1080 px, 20 fps, on white."
+      }
+    ]
   }
 ]

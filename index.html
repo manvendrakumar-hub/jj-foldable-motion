@@ -450,11 +450,11 @@
     <h3 class="mh">Motion 2 · Orbit fold <span class="chip plain">New idea</span></h3>
     <div class="split">
       <div>
-        <p class="prose">One continuous camera orbit of about 400 degrees around the floating frame. It opens on a front-on hero shot, swings round the side and behind while the temples fold, climbs high as the two halves fold back, then comes down to a front push-in on the folded stack with a light sweep across the lens.</p>
+        <p class="prose">One continuous camera orbit of about 400 degrees around the floating frame. It opens on a front-on hero shot, swings round the side and behind while the temples fold, climbs high as the two halves fold back, then, once it is fully folded, makes a full 360° turn around the folded frame and settles on a front three-quarter.</p>
         <ul class="facts">
-          <li><span class="k">Length</span><span class="v">8.0 s · 240 frames at 30 fps</span></li>
-          <li><span class="k">Camera</span><span class="v">85 mm, f/14. Orbit 0° to 396°, height 5° up to 42° and back to 16°, closing in from 16 to 10.5 units.</span></li>
-          <li><span class="k">Look</span><span class="v">White studio, soft shadow, one light sweep at the end.</span></li>
+          <li><span class="k">Length</span><span class="v">10.3 s · 310 frames at 30 fps</span></li>
+          <li><span class="k">Camera</span><span class="v">85 mm, f/14. Orbit 0° to 235° through the fold, then one full 360° turn round the folded frame, ending at a front three-quarter (756°). Height 5° up to 42° and down to 16°.</span></li>
+          <li><span class="k">Look</span><span class="v">White studio, soft floor shadow, glossy softbox reflections that sweep across the lens during the 360° turn.</span></li>
           <li><span class="k">Says</span><span class="v">The product from every side, including the inside of the temples. A premium hero move.</span></li>
         </ul>
       </div>
@@ -465,8 +465,8 @@
             <tr><th scope="row">1 to 40</th><td data-label="What happens">Front-on hero hold, slow push-in</td></tr>
             <tr><th scope="row">44 to 96</th><td data-label="What happens">Camera swings round the side and behind; temples fold in half, then swing in</td></tr>
             <tr><th scope="row">104 to 146</th><td data-label="What happens">High angle as both halves swing back on the plate</td></tr>
-            <tr><th scope="row">146 to 240</th><td data-label="What happens">Down to a front three-quarter and push in on the stack</td></tr>
-            <tr><th scope="row">168 to 214</th><td data-label="What happens">Light sweep across the lens</td></tr>
+            <tr><th scope="row">146 to 292</th><td data-label="What happens">Full 360° turn around the folded frame, easing down to a front three-quarter</td></tr>
+            <tr><th scope="row">292 to 310</th><td data-label="What happens">Hold on the folded frame</td></tr>
           </tbody>
         </table>
       </div>
@@ -507,7 +507,7 @@
     <p class="lede">Two motions for the 253861 foldable, side by side. They play on a loop; click one to see it larger. Each can be downloaded with its thumbnail.</p>
   </header>
   <div id="cards" class="grid g2" style="margin-top:36px;"><div class="loadnote">Loading the motions…</div></div>
-  <p class="foot" style="margin-top:56px;">Web preview copies: H.264, 720 px square, no audio. The download is the full 1080 px render. Every frame is rendered from the product's 3D file.</p>
+  <p class="foot" style="margin-top:56px;">Web preview copies: H.264, 720 px square, no audio. The download is the full 1080 px render. Motion 2 also comes as AVIF, WebP, GIF and Lottie JSON for places where MP4 will not play (hover a button for what it is). Every frame is rendered from the product's 3D file.</p>
 </div>
 
 <!-- ============================ ALL 3 PIDS ============================ -->
@@ -615,7 +615,9 @@
       var a = el("a", "dl"); a.href = c.download.src; a.setAttribute("download", c.download.name);
       a.appendChild(document.createTextNode("Download video ")); a.appendChild(el("small", null, mb(c.download.bytes)));
       var t = el("a", "dl ghost", "Download thumbnail"); t.href = c.thumb.src; t.setAttribute("download", c.thumb.name);
-      dls.appendChild(a); dls.appendChild(t); cap.appendChild(dls);
+      dls.appendChild(a); dls.appendChild(t);
+      if (c.formats) { c.formats.forEach(function (f) { var x = el("a", "dl ghost"); x.href = f.src; x.setAttribute("download", f.name); if (f.tip) { x.title = f.tip; } x.appendChild(document.createTextNode(f.label + " ")); x.appendChild(el("small", null, mb(f.bytes))); dls.appendChild(x); }); }
+      cap.appendChild(dls);
     }
     fig.appendChild(cap);
     return fig;

@@ -90,6 +90,27 @@
         "name": "JJ253861-Motion2-Orbit360-340px-20fps.json",
         "bytes": 969583,
         "tip": "340 px, 20 fps, 970 KB. Identical on screens up to 340 px, softer above that. Same frames, same timing as the 1080 file."
+      },
+      {
+        "label": "GIF ≤1 MB",
+        "src": "videos/m2-orbit-fold-370-20fps-u1mb.gif",
+        "name": "JJ253861-Motion2-Orbit360-370px-20fps-under1mb.gif",
+        "bytes": 997116,
+        "tip": "370 px, 20 fps, 997 KB. A true GIF, plays anywhere GIF plays. 256 colours, so gradients dither - the ceiling of what GIF can do under 1 MB."
+      },
+      {
+        "label": "WebP ≤1 MB",
+        "src": "videos/m2-orbit-fold-480-20fps-u1mb.webp",
+        "name": "JJ253861-Motion2-Orbit360-480px-20fps-under1mb.webp",
+        "bytes": 926582,
+        "tip": "480 px, 20 fps, 927 KB. Clean. Drop-in for Glide / Coil / Fresco / SDWebImage / expo-image / Flutter / WebView - usually one extra line in the app."
+      },
+      {
+        "label": "AVIF ≤1 MB",
+        "src": "videos/m2-orbit-fold-1080-20fps-u1mb.avif",
+        "name": "JJ253861-Motion2-Orbit360-1080-20fps-under1mb.avif",
+        "bytes": 745002,
+        "tip": "Full 1080 px, 20 fps, 745 KB. Best quality per byte. Plays in modern WebViews; native apps need an AVIF coder (SDWebImageAVIFCoder / APNG4Android)."
       }
     ]
   }

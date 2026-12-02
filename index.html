@@ -346,6 +346,8 @@
 
   /* ---------- additions for square video, downloads and the pipeline ---------- */
   .vid.r11 { aspect-ratio: 1 / 1; }
+  .vid.gif { display: block; }
+  .vid.gif img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: block; }
   dialog.sq video { aspect-ratio: 1 / 1; }
   .cap-top { display: flex; flex-wrap: wrap; align-items: flex-start; justify-content: space-between; gap: 8px 12px; }
   .cap-top .cap-title { flex: 1 1 160px; min-width: 0; }
@@ -388,6 +390,7 @@
       <button type="button" role="tab" id="tab-plan" class="tab" aria-selected="true" aria-controls="panel-plan" data-tab="plan">Plan</button>
       <button type="button" role="tab" id="tab-outputs" class="tab" aria-selected="false" aria-controls="panel-outputs" tabindex="-1" data-tab="outputs">Outputs</button>
       <button type="button" role="tab" id="tab-pids" class="tab" aria-selected="false" aria-controls="panel-pids" tabindex="-1" data-tab="pids">All 3 PIDs</button>
+      <button type="button" role="tab" id="tab-gifs" class="tab" aria-selected="false" aria-controls="panel-gifs" tabindex="-1" data-tab="gifs">Final GIFs</button>
     </div>
   </div>
 
@@ -521,6 +524,51 @@
   <p class="foot" style="margin-top:56px;">Web preview copies: H.264, 720 px square, no audio. Each download button delivers the full 1080 px render (&lt; 5 MB).</p>
 </div>
 
+<!-- ============================ FINAL GIFS ============================ -->
+<div class="panel" id="panel-gifs" role="tabpanel" aria-labelledby="tab-gifs" hidden>
+  <header>
+    <p class="eyebrow"><i></i>John Jacobs · Foldable Range</p>
+    <h1>Final GIFs</h1>
+    <p class="lede">Motion 4 rev2 for all three PIDs: a five-second fold, then one full turn on the folded stack. 819 px, 70&nbsp;ms frames, clean palette — under 3&nbsp;MB each, ready for the app. Click a GIF to open it full size.</p>
+  </header>
+  <div class="grid g3" style="margin-top:36px;">
+    <figure class="clip">
+      <a class="vid r11 gif" href="videos/m4-rev2-253861.gif" target="_blank" rel="noopener" aria-label="Open the 253861 GIF at full size">
+        <img src="videos/m4-rev2-253861.gif" alt="253861 black foldable: fold then one full turn" loading="lazy" decoding="async">
+      </a>
+      <figcaption>
+        <div class="cap-top"><span class="cap-title">253861 · Black / Blue</span></div>
+        <div class="cap-meta"><span class="chip plain">75 frames · 70 ms</span><span class="chip plain">819 × 819</span><span class="chip">Clean</span></div>
+        <span class="cap-text">Motion 4 rev2 — short fold, then one full turn on the folded stack.</span>
+        <div class="dls"><a class="dl" href="videos/m4-rev2-253861.gif" download="JJ253861_Motion4Rev2_FoldSpin_819px_70ms_75f_clean.gif">Download GIF <small>2.79 MB</small></a></div>
+      </figcaption>
+    </figure>
+    <figure class="clip">
+      <a class="vid r11 gif" href="videos/m4-rev2-253862.gif" target="_blank" rel="noopener" aria-label="Open the 253862 GIF at full size">
+        <img src="videos/m4-rev2-253862.gif" alt="253862 ruby foldable: fold then one full turn" loading="lazy" decoding="async">
+      </a>
+      <figcaption>
+        <div class="cap-top"><span class="cap-title">253862 · Ruby Mahogany / Green</span></div>
+        <div class="cap-meta"><span class="chip plain">75 frames · 70 ms</span><span class="chip plain">819 × 819</span><span class="chip">Clean</span></div>
+        <span class="cap-text">Motion 4 rev2 — short fold, then one full turn on the folded stack.</span>
+        <div class="dls"><a class="dl" href="videos/m4-rev2-253862.gif" download="JJ253862_Motion4Rev2_FoldSpin_819px_70ms_75f_clean.gif">Download GIF <small>2.83 MB</small></a></div>
+      </figcaption>
+    </figure>
+    <figure class="clip">
+      <a class="vid r11 gif" href="videos/m4-rev2-253863.gif" target="_blank" rel="noopener" aria-label="Open the 253863 GIF at full size">
+        <img src="videos/m4-rev2-253863.gif" alt="253863 burgundy foldable: fold then one full turn" loading="lazy" decoding="async">
+      </a>
+      <figcaption>
+        <div class="cap-top"><span class="cap-title">253863 · Burgundy / Rose</span></div>
+        <div class="cap-meta"><span class="chip plain">75 frames · 70 ms</span><span class="chip plain">819 × 819</span><span class="chip">Clean</span></div>
+        <span class="cap-text">Motion 4 rev2 — short fold, then one full turn on the folded stack.</span>
+        <div class="dls"><a class="dl" href="videos/m4-rev2-253863.gif" download="JJ253863_Motion4Rev2_FoldSpin_819px_70ms_75f_clean.gif">Download GIF <small>2.56 MB</small></a></div>
+      </figcaption>
+    </figure>
+  </div>
+  <p class="foot" style="margin-top:56px;">Every GIF is built from the 1080 px render: 150 frames at 30 fps cut to 75 frames at 70 ms, one shared 256-colour palette with no dither, encoded with gifski at quality 100. They loop forever and use even frame delays, so the motion plays without jitter.</p>
+</div>
+
 <p class="foot">John Jacobs · Foldable motion · internal showcase · working notes, subject to change.</p>
 </div>
 
@@ -624,7 +672,7 @@
   }
 
   /* ---------------- tabs ---------------- */
-  var TABS = ["plan", "outputs", "pids"];
+  var TABS = ["plan", "outputs", "pids", "gifs"];
   var tabEls = {}, panelEls = {};
   TABS.forEach(function (t) { tabEls[t] = document.getElementById("tab-" + t); panelEls[t] = document.getElementById("panel-" + t); });
   var current = null;
